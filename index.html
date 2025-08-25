@@ -50,11 +50,11 @@ min-height: 100vh;
 </head>
 <body>
   
-    <h2 class="app-title">Area of Rectangle</h2>
+    <h2 class="app-title">Perimeter of Rectangle</h2>
      <div class="container">
         <input type="text" placeholder="Enter length" class="number-input" id="num1"/>
         <input type="text" placeholder="Enter breadth" class="number-input" id="num2"/>
-        <p class="answer" id="ans">Area</p>
+        <p class="answer" id="ans">Perimeter Of Rectangle</p>
         <button type="calculate" class="btn-claculate" onclick="calculate()"> Calculate
         </button>
       </br>
@@ -71,10 +71,10 @@ min-height: 100vh;
             const ansElement=document.getElementById("ans");
 
             
-            const area = 2 *(parseInt(input1.value) + parseInt(input2.value));
+            const ans= 2 *(parseInt(input1.value) + parseInt(input2.value));
       
 
-            ansElement.innerHTML =`Area : ${area} m<sup>2</sup>` ;
+            ansElement.innerHTML =`Perimerter : ${ans} m<sup>2</sup>` ;
 
         }
         function Reset(){
